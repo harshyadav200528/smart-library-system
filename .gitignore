@@ -1,0 +1,13 @@
+# Build output
+build/
+cmake-build-*/
+
+# Runtime data created by the server (seed CSVs in data/ are kept)
+*.db
+*.log
+
+# Editor / OS artefacts
+.vscode/
+.idea/
+*.swp
+.DS_Store

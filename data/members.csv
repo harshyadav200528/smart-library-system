@@ -1,0 +1,6 @@
+id,name,email,role,joined_date,max_loans
+M001,Aarav Sharma,aarav@example.com,admin,2025-01-15,10
+M002,Priya Patel,priya@example.com,librarian,2025-02-01,10
+M003,Rahul Verma,rahul@example.com,member,2025-03-10,5
+M004,Sneha Iyer,sneha@example.com,member,2025-04-22,5
+M005,Vikram Singh,vikram@example.com,member,2025-06-05,5

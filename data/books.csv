@@ -1,0 +1,21 @@
+isbn,title,author,year,genre,copies_total,copies_available
+978-0134685991,Effective Java,Joshua Bloch,2018,Programming,3,3
+978-0201633610,Design Patterns,Erich Gamma,1994,Programming,2,2
+978-0132350884,Clean Code,Robert C. Martin,2008,Programming,4,4
+978-0134494166,Clean Architecture,Robert C. Martin,2017,Programming,2,2
+978-0262033848,Introduction to Algorithms,Thomas H. Cormen,2009,Algorithms,3,3
+978-0321573513,Algorithms,Robert Sedgewick,2011,Algorithms,2,2
+978-0131103627,The C Programming Language,Brian W. Kernighan,1988,Programming,3,3
+978-0321714114,The C++ Programming Language,Bjarne Stroustrup,2013,Programming,2,2
+978-0596007126,Head First Design Patterns,Eric Freeman,2004,Programming,2,2
+978-1491903995,Effective Modern C++,Scott Meyers,2014,Programming,3,3
+978-1491950357,Designing Data-Intensive Applications,Martin Kleppmann,2017,System Design,2,2
+978-0133065268,Computer Networking,James Kurose,2012,Networking,2,2
+978-0133594140,Operating System Concepts,Abraham Silberschatz,2018,Systems,3,3
+978-0134092669,Database System Concepts,Abraham Silberschatz,2019,Databases,2,2
+978-0124077263,Computer Organization and Design,David Patterson,2013,Systems,2,2
+978-0135957059,The Pragmatic Programmer,David Thomas,2019,Programming,3,3
+978-0201616224,The Mythical Man-Month,Frederick Brooks,1995,Management,2,2
+978-0201896831,The Art of Computer Programming,Donald Knuth,2011,Algorithms,1,1
+978-1133187790,Introduction to the Theory of Computation,Michael Sipser,2012,Theory,2,2
+978-0134610993,Artificial Intelligence: A Modern Approach,Stuart Russell,2020,AI,2,2
